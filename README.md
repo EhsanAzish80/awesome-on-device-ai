@@ -1,10 +1,22 @@
 # Awesome On-Device AI (Apple Platforms) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+[![CC0](https://img.shields.io/badge/license-CC0-blue.svg)](LICENSE)
+[![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 > Run AI models **on** the iPhone, iPad, Mac, and Vision Pro — not in someone else's datacenter.
 
 A curated list of frameworks, libraries, model runners, apps, models, and learning resources for building AI that runs locally on Apple silicon. Private by default, zero inference cost, works offline.
 
 Maintained by [Ehsan Azish](https://github.com/EhsanAzish80) · PRs welcome — see [contributing](CONTRIBUTING.md).
+
+**Last reviewed:** August 2026.
+
+## Scope & quality bar
+
+- The AI inference or analysis must run on the Apple device; cloud-only wrappers do not qualify.
+- Apple silicon must be a first-class target, with a native Apple framework or a credible Metal, Core ML, or MLX path.
+- Entries should be maintained, usable, and linked to a primary source rather than a listicle.
+- Commercial apps are welcome when they are useful proof that on-device AI can ship. Maintainer-owned apps are disclosed separately.
 
 ## Contents
 
@@ -16,6 +28,7 @@ Maintained by [Ehsan Azish](https://github.com/EhsanAzish80) · PRs welcome — 
 - [Speech & audio](#speech--audio)
 - [Image generation & vision](#image-generation--vision)
 - [Apps that run models locally](#apps-that-run-models-locally)
+- [Maintainer's apps](#maintainers-apps)
 - [Models for Apple silicon](#models-for-apple-silicon)
 - [Sample code & example apps](#sample-code--example-apps)
 - [Learning](#learning)
@@ -108,6 +121,16 @@ Maintained by [Ehsan Azish](https://github.com/EhsanAzish80) · PRs welcome — 
 - [superwhisper](https://superwhisper.com) - Local voice-to-text dictation for macOS, built on on-device models.
 
 *Images:* see [Image generation & vision](#image-generation--vision).
+
+## Maintainer's apps
+
+The following commercial apps are built by this list's maintainer, [Ehsan Azish](https://github.com/EhsanAzish80). They are included as concrete, shipping examples across different on-device AI workloads—not as endorsements or paid placements.
+
+- [ECHO Survival AI](https://apps.apple.com/us/app/echo-survival-ai/id6756616533) - iPhone survival assistant combining Apple Foundation Models or downloadable local models with on-device knowledge retrieval for offline guidance.
+- [Sorto: Smart Email Assistant](https://apps.apple.com/us/app/sorto-smart-email-assistant/id6760287842) - iPhone, iPad, and Mac email triage that classifies and ranks messages with Apple's on-device Foundation Models framework.
+- [Filmforge](https://apps.apple.com/us/app/filmforge/id6767486665) - Native Mac video toolkit with local speech transcription, subject-aware reframing, segmentation, stabilization, and audio cleanup.
+- [Pictureforge](https://apps.apple.com/us/app/pictureforge/id6778430605) - Native Mac image editor using Apple Vision and Core ML for subject selection, background removal, upscaling, denoising, and auto-enhancement.
+- [Imminent](https://apps.apple.com/us/app/imminent/id6762452154) - Apple Vision Pro preparation workspace that generates interview, presentation, meeting, and study material with Foundation Models on-device.
 
 ## Models for Apple silicon
 
